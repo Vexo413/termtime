@@ -1,0 +1,22 @@
+[package]
+name = "termtime"
+version = "0.1.0"
+description = "An example generated using the simple template"
+authors = ["clean"]
+license = "MIT"
+edition = "2024"
+
+[dependencies]
+crossterm = "0.28.1"
+ratatui = "0.30.0"
+color-eyre = "0.6.3"
+chrono = "0.4.42"
+figlet-rs = "0.1.5"
+strum = { version = "0.27.2", features=["derive"] }
+xdg = "3.0.0"
+toml = "0.9.8"
+serde = {version = "1.0.228", features=["derive"] }
+rodio = "0.21.1"
+dirs = "5.0"
+thiserror = "1.0"
+cfonts = "1.3.0"
