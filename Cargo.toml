@@ -10,7 +10,7 @@ edition = "2024"
 crossterm = "0.28.1"
 ratatui = "0.30.0"
 color-eyre = "0.6.3"
-chrono = "0.4.42"
+chrono = "0.4.43"
 figlet-rs = "0.1.5"
 strum = { version = "0.27.2", features=["derive"] }
 xdg = "3.0.0"
